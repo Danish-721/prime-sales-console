@@ -2,6 +2,8 @@
 
 A responsive React dashboard for reviewing November 2026 transaction activity. It loads the 240 supplied mock orders from `public/data/transactions.json`.
 
+[Live dashboard](https://prime-sales-console.vercel.app/) | [GitHub repository](https://github.com/Danish-721/prime-sales-console)
+
 ## Setup
 
 Use Node.js 22 LTS as specified in the client brief. The production build passed on Node.js 22.23.5 and 24.16.0.
@@ -62,9 +64,10 @@ Automated browser checks ran in Chrome 158.0.8127.108 against the production pre
 | Runtime and code review | Passed locally. Chrome reported no errors, warnings or uncaught exceptions after the favicon fix, including after reload. Source review confirmed separate components, CSS modules, ES6+ and memoized derivation. |
 | Loading and error | Passed. A delayed, invalid mock response exercised both states. |
 | Build and dependency audit | Passed. Vite production build succeeded. The starter's Vite version was updated to 6.4.6. npm reported zero dependency vulnerabilities. |
-| Hosted deployment | Pending publication authorization. Live URL checks have not run. |
+| Hosted deployment | Passed. The public Vercel URL returned HTTP 200 without credentials. Chrome repeated the initial metrics, all six sorts, search, combined filters, card toggles, pagination, responsive checks and reload with no console errors or warnings. |
 
 ## Scope
 
 This dashboard uses a static November mock dataset. The browser checks used desktop Chrome with resized viewports.
+
 

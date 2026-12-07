@@ -4,8 +4,9 @@ The React dashboard is implemented and verified against the supplied mock transa
 
 GitHub repository: https://github.com/Danish-721/prime-sales-console
 Source upload: Published and verified on the main branch.
-Live deployment URL: Pending publication authorization.
-Hosted verification: Pending deployment.
+Live deployment URL: https://prime-sales-console.vercel.app/
+Hosted verification: Public HTTP 200. Chrome passed metrics, sorting, search, filters, card interactions, pagination, responsive layout and reload with no console errors or warnings.
 
 Fixed compensation: INR 847.
+
 
