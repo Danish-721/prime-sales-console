@@ -1,0 +1,20 @@
+.filters {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) repeat(2, minmax(0, 180px)) minmax(0, 146px);
+  gap: 12px 19px;
+  padding: 0;
+  margin: 0 0 19px;
+  min-width: 0;
+  border: 0;
+}
+
+.filters > * { min-width: 0; width: 100%; text-align: left; }
+
+@media (max-width: 620px) {
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 8px; }
+  .filters > * { padding-inline: 8px; }
+}
+
+@media (max-width: 330px) {
+  .filters { grid-template-columns: 1fr; }
+}

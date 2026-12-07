@@ -1,0 +1,10 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 76px;
+  padding: 16px 22px;
+  background: var(--surface);
+  font-size: 17px;
+  font-weight: 750;
+}

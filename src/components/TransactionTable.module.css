@@ -1,0 +1,45 @@
+.scroll { overflow-x: auto; border-radius: 5px; margin-inline: -8px; }
+
+.table {
+  width: 100%;
+  min-width: 660px;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.table thead { background: #e8eff5; }
+.table thead th { padding: 0; }
+.table thead button {
+  width: 100%;
+  min-height: 42px;
+  text-align: left;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-weight: 700;
+}
+.table thead button:focus-visible { outline-offset: -3px; }
+.table [aria-sort] button { color: var(--accent); }
+.table tbody tr:nth-child(even) { background: #f5f7fa; }
+.table tbody th, .table td { padding: 12px; font-weight: 400; }
+.table [data-status="Paid"] { color: var(--accent); }
+.table [data-status="Refunded"] { color: #a14336; }
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding-top: 16px;
+  color: var(--secondary);
+  font-size: 13px;
+}
+.footer p { margin: 0; }
+.pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pagination button { min-height: 34px; }
+.hint { display: none; flex-basis: 100%; }
+@media (max-width: 740px) { .hint { display: block; } }
