@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+INPUT_FILES/
+START_HERE.txt
+SUBMISSION_CHECKLIST.txt
+.env*
+.project-git/
