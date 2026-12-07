@@ -4,7 +4,7 @@ A responsive React dashboard for reviewing November 2026 transaction activity. I
 
 ## Setup
 
-Use Node.js 22 LTS as specified in the client brief. Local verification used Node.js 24.16.0.
+Use Node.js 22 LTS as specified in the client brief. The production build passed on Node.js 22.23.5 and 24.16.0.
 
 ```sh
 npm ci
@@ -67,3 +67,4 @@ Automated browser checks ran in Chrome 158.0.8127.108 against the production pre
 ## Scope
 
 This dashboard uses a static November mock dataset. The browser checks used desktop Chrome with resized viewports.
+
