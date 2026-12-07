@@ -1,0 +1,10 @@
+﻿Prime Ecommerce Store India | Sales Console
+
+The React dashboard is implemented and verified against the supplied mock transactions. It includes four interactive sales cards, combined search and filters, sortable columns, pagination and a responsive layout. The production build and local Chrome checks passed.
+
+GitHub repository: https://github.com/Danish-721/prime-sales-console
+Source upload: Pending publication authorization.
+Live deployment URL: Pending publication authorization.
+Hosted verification: Pending deployment.
+
+Fixed compensation: INR 847.

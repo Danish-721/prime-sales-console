@@ -6,3 +6,4 @@ START_HERE.txt
 SUBMISSION_CHECKLIST.txt
 .env*
 .project-git/
+.vercel/
